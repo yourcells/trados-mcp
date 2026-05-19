@@ -1,0 +1,34 @@
+# C# / .NET — obj 是中间产物，bin/ 含运行必需的 exe + 第三方 dll（保留）
+TradosWorker/obj/
+*.pdb
+*.user
+*.suo
+.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs / temp
+*.log
+_test_*
+*.tmp
+
+# NuGet packages dir（PackageReference 走全局缓存，不需要本地 packages/）
+packages/
+*.nupkg
+
+# 用户本地配置覆盖
+*.local.json
